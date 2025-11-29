@@ -1,0 +1,25 @@
+<!-- templates/about.html -->
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-lg-8 mx-auto fade-in">
+    <div class="card p-4">
+      <h3 class="mb-3">About This Project</h3>
+      <p class="text-muted">
+        This is a final-year project demonstrating a Fake News Detection system built with machine learning and natural language processing.
+        The model was trained using logistic regression on a labeled news dataset. The frontend is implemented with Flask and Bootstrap.
+      </p>
+
+      <h5 class="mt-4">Project details</h5>
+      <ul class="text-muted">
+        <li>Dataset: Publicly available news datasets (train/test split)</li>
+        <li>Preprocessing: Tokenization, lemmatization, stopword removal</li>
+        <li>Model: Logistic Regression</li>
+      </ul>
+
+      <h5 class="mt-4">Contributor</h5>
+      <p class="mb-0 text-muted">Sindhu Adhikari</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

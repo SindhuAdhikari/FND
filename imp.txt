@@ -1,0 +1,2 @@
+venv/Scripts/Activate.ps1 = activate venv
+py app.py =run app

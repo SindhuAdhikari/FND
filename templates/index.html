@@ -1,0 +1,93 @@
+<!-- templates/index.html -->
+{% extends "base.html" %}
+{% block content %}
+<div class="row align-items-center">
+  <div class="col-lg-6 mb-4 fade-in">
+    <div class="card-hero p-5">
+      <h1 class="mb-3">
+        <span class="typewriter">Verify news quickly using ML</span>
+      </h1>
+      <p class="lead text-muted">
+        Protect yourself and others from misinformation. Paste any news text or headline and our model will analyze and tell whether it is likely real or fake.
+      </p>
+
+      <div class="mt-4">
+        <a href="{{ url_for('predict') }}" class="btn btn-primary btn-cta me-2">
+          <i class="bi bi-search"></i> Get Started
+        </a>
+        <a href="{{ url_for('about') }}" class="btn btn-outline-secondary btn-cta">
+          <i class="bi bi-info-circle"></i> Learn More
+        </a>
+      </div>
+
+      <div class="mt-5">
+        <div class="row g-3">
+          <div class="col-6 feature">
+            <div class="d-flex gap-3">
+              <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+              <div>
+                <h6 class="mb-0">Fast</h6>
+                <small class="text-muted">Results in milliseconds</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 feature">
+            <div class="d-flex gap-3">
+              <div class="feature-icon"><i class="bi bi-graph-up"></i></div>
+              <div>
+                <h6 class="mb-0">Accurate</h6>
+                <small class="text-muted">Trained logistic regression model</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 feature">
+            <div class="d-flex gap-3">
+              <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <h6 class="mb-0">Secure</h6>
+                <small class="text-muted">Runs locally on your machine</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 feature">
+            <div class="d-flex gap-3">
+              <div class="feature-icon"><i class="bi bi-people"></i></div>
+              <div>
+                <h6 class="mb-0">User Friendly</h6>
+                <small class="text-muted">Interactive UI</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="col-lg-6 fade-in">
+    <div class="text-center">
+      <!-- Put hero_img.svg in static/ or replace with any image -->
+      <img src="{{ url_for('static', filename='hero_img.svg') }}" alt="hero" class="img-fluid rounded shadow-sm">
+    </div>
+  </div>
+</div>
+
+<hr class="my-5">
+
+<div class="row gy-4">
+  <div class="col-md-4 fade-in">
+    <div class="card p-4">
+      <h5>How it works</h5>
+      <p class="mb-0 text-muted">We preprocess text (tokenize, lemmatize, remove stopwords), vectorize using TF-IDF and apply a trained logistic regression model to predict.</p>
+    </div>
+  </div>
+  <div class="col-md-4 fade-in">
+    <div class="card p-4">
+      <h5>Use cases</h5>
+      <p class="mb-0 text-muted">Use during news reading, social share checks.</p>
+    </div>
+  </div>
+ 
+  </div>
+</div>
+{% endblock %}
